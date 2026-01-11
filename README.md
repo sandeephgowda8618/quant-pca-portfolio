@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Quant Portfolio Optimization (PCA + Mean–Variance)
 
 This project implements a quantitative portfolio optimization pipeline
@@ -37,3 +38,7 @@ Returns matrix
 Covariance matrix
 Eigenvalues (risk contribution)
 Explained variance plot
+=======
+# quant-pca-portfolio
+Portfolio Optimization with PCA + Mean–Variance
+>>>>>>> 1ff54f545235676d13459ef93e291278a02eebd6
